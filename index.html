@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Nur Azis Friananda</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #667eea 0%, #ff0000 100%);
+            color: #333;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            color: rgb(0, 0, 0);
+            padding: 60px 20px;
+        }
+        header img {
+            border-radius: 50%;
+            width: 150px;
+            height: 150px;
+            border: 5px solid white;
+            object-fit: cover;
+        }
+        h1, h2 {
+            margin: 10px 0;
+        }
+        section {
+            background: white;
+            margin: 20px 0;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .card {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            margin-bottom: 15px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+        button {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            margin-top: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        button:hover {
+            background: #5a6fd8;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: white;
+        }
+        a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="aziz.jpg" alt="Foto Nur Azis Friananda">
+        <h1>Nur Azis Friananda</h1>
+        <p>"Kreator digital yang suka belajar hal baru."</p>
+    </header>
+
+    <div class="container">
+        <section id="about">
+            <h2>Tentang Saya</h2>
+            <p>Saya adalah pemula di dunia coding yang sedang mencoba passion baru dalam desain web dan teknologi.</p>
+        </section>
+
+        <section id="skills">
+            <h2>Keterampilan</h2>
+            <ul>
+                <li>HTML & CSS</li>
+                <li>JavaScript</li>
+                <li>Photoshop</li>
+                <li>UI/UX Design (dasar)</li>
+            </ul>
+        </section>
+
+        <section id="projects">
+            <h2>Proyek Saya</h2>
+
+            <div class="card">
+                <h3>Proyek 1: Website Berita</h3>
+                <p>Website sederhana berisi berita terbaru menggunakan HTML dan CSS.</p>
+                <button onclick="window.location.href='project1.html'">Lihat Proyek</button>
+            </div>
+
+            <div class="card">
+                <h3>Proyek 2: Kalkulator JS</h3>
+                <p>Kalkulator interaktif menggunakan JavaScript murni.</p>
+                <button onclick="window.location.href='project2.html'">Lihat Proyek</button>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Kontak</h2>
+            <p>Email: <a href="mailto:azisfriananda@gmail.com">azisfriananda@gmail.com</a></p>
+            <p>No HP: 085236341786</p>
+            <p>LinkedIn: <a href="https://linkedin.com/in/yourprofile" target="_blank">Profil LinkedIn</a></p>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Nur Azis Friananda. Desain Modern.</p>
+    </footer>
+
+    <script>
+        console.log("Portofolio dimuat dengan sukses!");
+    </script>
+</body>
+</html>

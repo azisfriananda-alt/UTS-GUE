@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hitung Luas Persegi Panjang</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: #f3f4f6;
+            padding: 50px;
+        }
+        input {
+            padding: 10px;
+            margin: 10px;
+            width: 200px;
+        }
+        button {
+            padding: 10px 15px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+        button:hover {
+            background: #5a6fd8;
+        }
+        a {
+            display: block;
+            margin-top: 30px;
+            color: #667eea;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <h1>Hitung Luas dan Keliling Persegi Panjang</h1>
+    <p>Masukkan panjang dan lebar:</p>
+    <input type="number" id="panjang" placeholder="Panjang (cm)">
+    <input type="number" id="lebar" placeholder="Lebar (cm)">
+    <button onclick="hitung()">Hitung</button>
+    <p id="hasil"></p>
+
+    <a href="index.html">← Kembali ke Portofolio</a>
+
+    <script>
+        function hitung() {
+            const p = parseFloat(document.getElementById("panjang").value);
+            const l = parseFloat(document.getElementById("lebar").value);
+            if (isNaN(p) || isNaN(l)) {
+                document.getElementById("hasil").textContent = "Masukkan angka yang valid!";
+                return;
+            }
+            const luas = p * l;
+            const keliling = 2 * (p + l);
+            document.getElementById("hasil").textContent = 
+                `Luas = ${luas} cm², Keliling = ${keliling} cm`;
+        }
+    </script>
+</body>
+</html>
